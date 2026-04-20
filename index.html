@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hall Ticket Finder</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fb;
+      margin: 0;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 5px;
+    }
+
+    .subtitle {
+      color: gray;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    input {
+      width: 70%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      padding: 10px 15px;
+      margin: 5px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      background: #4CAF50;
+      color: white;
+    }
+
+    button:hover {
+      background: #45a049;
+    }
+
+    .download-btn {
+      background: #007bff;
+    }
+
+    .download-btn:hover {
+      background: #0069d9;
+    }
+
+    canvas {
+      width: 100%;
+      margin-top: 20px;
+      border: 1px solid #ddd;
+    }
+
+    #status {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    @media (max-width: 500px) {
+      input {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h2>🎓 Hall Ticket Finder</h2>
+  <div class="subtitle">Search & Download Instantly</div>
+
+  <input type="text" id="roll" placeholder="Enter Hall Ticket Number">
+  <br>
+  <button onclick="searchPDF()">Search</button>
+
+  <p id="status"></p>
+
+  <canvas id="pdfViewer"></canvas>
+
+  <br>
+  <button class="download-btn" onclick="downloadPagePDF()">⬇ Download PDF</button>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="logic.js"></script>
+
+</body>
+</html>
